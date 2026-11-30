@@ -1,0 +1,45 @@
+
+const shows = [
+  {
+    id: 1,
+    title: "Stranger Things",
+    genre: "Sci-Fi",
+    year: 2022,
+    rating: 8.7,
+    poster: "https://placehold.co/300x450/202b45/ffffff?text=Stranger+Things"
+  },
+  {
+    id: 2,
+    title: "Wednesday",
+    genre: "Comedy",
+    year: 2022,
+    rating: 8.0,
+    poster: "https://placehold.co/300x450/29202e/ffffff?text=Wednesday"
+  },
+  {
+    id: 3,
+    title: "Money Heist",
+    genre: "Thriller",
+    year: 2021,
+    rating: 8.2,
+    poster: "https://placehold.co/300x450/512323/ffffff?text=Money+Heist"
+  },
+  {
+    id: 4,
+    title: "Dark",
+    genre: "Mystery",
+    year: 2020,
+    rating: 8.7,
+    poster: "https://placehold.co/300x450/172b35/ffffff?text=Dark"
+  },
+  {
+    id: 5,
+    title: "The Witcher",
+    genre: "Fantasy",
+    year: 2023,
+    rating: 8.0,
+    poster: "https://placehold.co/300x450/39352c/ffffff?text=The+Witcher"
+  }
+];
+
+export default shows;
